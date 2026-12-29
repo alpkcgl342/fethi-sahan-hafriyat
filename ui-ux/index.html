@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fethi Şahan Hafriyat UI/UX tasarımı</title>
+<meta name="claude:search" content="Fethi Şahan Hafriyat sitesinin UI/UX tasarım sayfası: masaüstü ve telefon ekranları, ziyaretçi akışları, renkler, yazı tipleri, düğme ve form bileşenleri, erişilebilirlik kuralları.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="../img/favicon.png">
+<link rel="stylesheet" href="../css/style.css">
+<style>
+.kapak{padding-block:48px 72px}
+.kapak .en{display:grid;gap:22px}
+.kapak img.lg{width:200px}
+.kapak h1{max-width:none;font-size:clamp(2.8rem,6vw,4.8rem)}
+.kapak p{max-width:40em;font-size:1.15rem;color:var(--gumus)}
+.ekran{width:100%;border:1px solid var(--cizgi);border-radius:8px}
+figure{margin:0}figcaption{margin-top:12px;color:var(--gumus)}
+.bolum{padding-block:clamp(56px,7vw,96px)}
+.bolum>.en{display:grid;gap:32px}
+.acikz{background:#fff;color:#000}.acikz p{color:#333}
+.telefonlar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:22px}
+.telefonlar img{border:6px solid #3b3934;border-radius:26px;width:100%}
+.masa{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.akis{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,9fr);gap:20px 32px;padding:24px 0;border-top:2px solid #000;align-items:center}
+.akis ol{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px;margin:0;padding:0;list-style:none}
+.akis li{position:relative;display:grid;align-items:center;min-height:84px;padding:14px 16px;background:#000;color:#fff;border-radius:4px;font-weight:600}
+.akis li:last-child{background:var(--sari);color:#000}
+.akis li+li::before{content:"";position:absolute;left:-30px;top:50%;width:30px;height:2px;background:#000}
+.renkler{display:grid;grid-template-columns:repeat(6,minmax(0,1fr))}
+.renkler div{display:flex;flex-direction:column;justify-content:end;min-height:270px;padding:18px}
+.renkler b{font:800 1.6rem/1.05 var(--baslik)}.renkler span{font-size:.98rem;line-height:1.4;margin-top:6px}
+.yazi{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:40px}
+.yazi .buyukh{font:800 clamp(3.4rem,8vw,6.5rem)/.95 var(--baslik)}
+.olcek{margin:0}.olcek div{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:10px 0;border-top:1px solid var(--cizgi)}
+.olcek dt{line-height:1.1}.olcek dd{margin:0;color:var(--gumus);text-align:right}
+.parca{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.parca>div{display:grid;gap:16px;align-content:start;padding:26px;background:var(--komur);border-radius:4px}
+.parca .bz{background:#000;border:1px solid var(--cizgi)}
+.ustte{background:var(--sari-acik)!important}.odakta{outline:3px solid #fff;outline-offset:3px}
+.durum{display:grid;gap:8px;justify-items:start}.durum small{font-size:.95rem;color:var(--gumus)}
+.parca .dugmeler{gap:20px}
+.parca .sekmeler{flex-direction:column;margin:0;padding:0}
+.kural{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px;margin:0;padding:0;list-style:none}
+.kural b{display:block;font:800 1.6rem/1.1 var(--baslik);margin-bottom:6px}
+@media(max-width:900px){.telefonlar{display:flex;overflow-x:auto;padding-bottom:12px}.telefonlar figure{flex:0 0 240px}.masa,.yazi,.parca,.akis{grid-template-columns:minmax(0,1fr)}.renkler{grid-template-columns:repeat(2,minmax(0,1fr))}.renkler div{min-height:190px}.kural{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.akis ol{grid-template-columns:minmax(0,1fr);gap:18px}.akis li{min-height:60px}.akis li+li::before{left:24px;top:-18px;width:2px;height:18px}}
+</style>
+</head>
+<body>
+<svg class="simgeler" aria-hidden="true">
+<symbol id="i-tel" viewBox="0 0 24 24"><path fill="currentColor" d="M6.6 2.6 9.7 2l2 5-2.4 1.9a13 13 0 0 0 5.8 5.8L17 12.300l5 2-.6 3.100A4 4 0 0 1 17.300 21C9.600 20.400 3.600 14.400 3 6.700a4 4 0 0 1 3.600-4.100Z"/></symbol>
+<symbol id="i-wa" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3.500 20.500 4.900 16A8.800 8.800 0 1 1 8.200 19.200Z"/><path fill="currentColor" d="m9 7.500 1.500-.2.8 2.100-.9 1a5 5 0 0 0 2.900 2.900l1-.9 2.100.8-.2 1.500a1.600 1.600 0 0 1-1.700 1.300 7 7 0 0 1-6.800-6.800A1.600 1.600 0 0 1 9 7.500Z"/></symbol>
+<symbol id="i-ig" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.200"/></g><circle cx="17.200" cy="6.800" r="1.400" fill="currentColor"/></symbol>
+<symbol id="i-pin" viewBox="0 0 24 24"><path fill="currentColor" fill-rule="evenodd" d="M12 2a7 7 0 0 1 7 7c0 5-7 13-7 13S5 14 5 9a7 7 0 0 1 7-7Zm0 4.500a2.500 2.500 0 1 0 0 5 2.500 2.500 0 0 0 0-5Z"/></symbol>
+<symbol id="i-menu" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.500" d="M3 6h18M3 12h18M3 18h18"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path stroke="currentColor" stroke-width="2.500" d="m5 5 14 14M19 5 5 19"/></symbol>
+<symbol id="i-geri" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.500" d="m15 4-8 8 8 8"/></symbol>
+<symbol id="i-ileri" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.500" d="m9 4 8 8-8 8"/></symbol>
+</svg>
+<main>
+<section class="kapak"><div class="en">
+<img class="lg" src="../img/logo-480.png" width="480" height="289" alt="Fethi Şahan Hafriyat">
+<h1>Web sitesi UI/UX tasarımı</h1>
+<p>Sitenin tek bir işi var: ziyaretçiyi en kısa yoldan telefona ya da WhatsApp’a ulaştırmak. Ekranlar, renkler ve düğmeler bu amaca göre kuruldu.</p>
+<figure><img class="ekran" src="ekran/masaustu-giris.jpg" width="1440" height="900" alt="Masaüstü giriş ekranı"><figcaption>Masaüstü giriş. Başlık, hizmetler ve üç eylem ilk ekranda.</figcaption></figure>
+</div></section>
+<section class="bolum acikz"><div class="en"><h2>Ziyaretçi ne yapmak istiyor?</h2><div>
+<div class="akis"><div><h3>Acil iş</h3><p>Gece makine lazım, hemen birine ulaşmak istiyor.</p></div><ol><li>Siteyi telefonda açar</li><li>Alttaki “Hemen ara”ya basar</li><li>Fethi Şahan’la konuşur</li></ol></div><div class="akis"><div><h3>Fiyat merak eden</h3><p>Arsasını kazdıracak, önce yazışmak istiyor.</p></div><ol><li>Yaptığımız işler’den işi seçer</li><li>“Bu iş için yaz”a basar</li><li>WhatsApp hazır mesajla açılır</li></ol></div><div class="akis"><div><h3>Firma araştıran</h3><p>Müteahhit, makineleri ve geçmişi görmek istiyor.</p></div><ol><li>Makinelere bakar</li><li>Hakkımızda ve galeriyi inceler</li><li>Üç numaradan birini arar</li></ol></div>
+</div></div></section>
+<section class="bolum"><div class="en"><h2>Telefon ekranları</h2><div class="telefonlar">
+<figure><img src="ekran/telefon-giris.jpg" width="600" height="1298" alt="Giriş. Arama ve WhatsApp hep alt çubukta." loading="lazy"><figcaption>Giriş. Arama ve WhatsApp hep alt çubukta.</figcaption></figure><figure><img src="ekran/telefon-menu.jpg" width="600" height="1298" alt="Açık menü. Satırlar parmakla rahat seçilir." loading="lazy"><figcaption>Açık menü. Satırlar parmakla rahat seçilir.</figcaption></figure><figure><img src="ekran/telefon-makineler.jpg" width="600" height="1298" alt="Makine kartı. Her kartta iki net eylem." loading="lazy"><figcaption>Makine kartı. Her kartta iki net eylem.</figcaption></figure><figure><img src="ekran/telefon-hizmetler.jpg" width="600" height="1298" alt="Hizmetler. Sekmeler yana kayar." loading="lazy"><figcaption>Hizmetler. Sekmeler yana kayar.</figcaption></figure><figure><img src="ekran/telefon-mesaj.jpg" width="600" height="1298" alt="Mesaj formu. Yazılan mesaj anında görünür." loading="lazy"><figcaption>Mesaj formu. Yazılan mesaj anında görünür.</figcaption></figure>
+</div><h2>Masaüstü ekranları</h2><div class="masa">
+<figure><img class="ekran" src="ekran/masaustu-yedi-yirmidort.jpg" width="1100" height="688" alt="7/24 bölümü. Çubuklar günün 24 saatini gösterir, uzun olan şu anki saattir." loading="lazy"><figcaption>7/24 bölümü. Çubuklar günün 24 saatini gösterir, uzun olan şu anki saattir.</figcaption></figure><figure><img class="ekran" src="ekran/masaustu-hizmetler.jpg" width="1100" height="688" alt="Hizmetler. Soldan seçilen iş sağda açılır." loading="lazy"><figcaption>Hizmetler. Soldan seçilen iş sağda açılır.</figcaption></figure><figure><img class="ekran" src="ekran/masaustu-hakkimizda.jpg" width="1100" height="688" alt="Hakkımızda. Beyaz zemin bu bölümü sayfanın geri kalanından ayırır." loading="lazy"><figcaption>Hakkımızda. Beyaz zemin bu bölümü sayfanın geri kalanından ayırır.</figcaption></figure>
+</div></div></section>
+<section aria-label="Renkler"><div class="renkler">
+<div style="background:#000000;color:#fff"><b>Siyah</b><span>#000000</span><span>Zemin ve sarı üstündeki yazı</span><span>Sarı üstünde 12,0:1</span></div><div style="background:#1a1917;color:#fff"><b>Kömür</b><span>#1a1917</span><span>Kart, form alanı, ikincil düğme</span><span>Beyaz yazıyla 17,6:1</span></div><div style="background:#f9b91a;color:#000"><b>Altın sarısı</b><span>#f9b91a</span><span>Ana düğme, seçili sekme, geniş bantlar</span><span>Siyah yazıyla 12,0:1</span></div><div style="background:#c4c5c7;color:#000"><b>Metal gümüşü</b><span>#c4c5c7</span><span>Açıklama yazıları ve menü</span><span>Siyah zeminde 12,2:1</span></div><div style="background:#ffffff;color:#000"><b>Beyaz</b><span>#ffffff</span><span>Başlıklar, Hakkımızda zemini</span><span>Siyah yazıyla 21:1</span></div><div style="background:#1f7a45;color:#fff"><b>Mesaj yeşili</b><span>#1f7a45</span><span>Yalnızca WhatsApp düğmeleri</span><span>Beyaz yazıyla 5,3:1</span></div>
+</div></section>
+<section class="bolum"><div class="en"><h2>Yazı tipleri</h2><div class="yazi">
+<div><p class="buyukh">Kazı, dolgu, yıkım</p><p style="margin-top:18px;font-size:1.2rem">Başlıklar Sofia Sans Extra Condensed: makine üstü yazıları gibi dar ve kalın. Metinler Sofia Sans: telefonda rahat okunur. İkisi de ç, ğ, ı, İ, ö, ş, ü harflerini eksiksiz içerir.</p></div>
+<dl class="olcek">
+<div><dt style="font:800 4rem/1 var(--baslik)">Ana başlık</dt><dd>50 – 94 px, 800</dd></div>
+<div><dt style="font:800 3rem/1 var(--baslik)">Bölüm başlığı</dt><dd>40 – 64 px, 800</dd></div>
+<div><dt style="font:800 1.9rem/1 var(--baslik)">Kart başlığı</dt><dd>30 px, 800</dd></div>
+<div><dt style="font-size:1.2rem">Giriş metni</dt><dd>19 px, 400</dd></div>
+<div><dt>Metin</dt><dd>17 px, 400</dd></div>
+<div><dt style="font-weight:700">Düğme</dt><dd>17 px, 700</dd></div>
+</dl></div></div></section>
+<section class="bolum" style="border-top:1px solid var(--cizgi)"><div class="en"><h2>Bileşenler</h2><div class="parca">
+<div><h3>Ana düğme</h3><div class="dugmeler"><div class="durum"><a class="btn" href="#"><svg class="ic" aria-hidden="true"><use href="#i-tel"/></svg>Hemen ara</a><small>Normal</small></div><div class="durum"><a class="btn ustte" href="#"><svg class="ic" aria-hidden="true"><use href="#i-tel"/></svg>Hemen ara</a><small>Üzerine gelince</small></div><div class="durum"><a class="btn odakta" href="#"><svg class="ic" aria-hidden="true"><use href="#i-tel"/></svg>Hemen ara</a><small>Klavye odağı</small></div></div></div>
+<div class="bz"><h3>Diğer düğmeler</h3><div class="dugmeler"><div class="durum"><a class="btn wa" href="#"><svg class="ic" aria-hidden="true"><use href="#i-wa"/></svg>WhatsApp’tan yaz</a><small>Mesaj</small></div><div class="durum"><a class="btn cizgi" href="#">Makineleri gör</a><small>İkincil</small></div></div></div>
+<div class="bz"><h3>Sekme</h3><div class="sekmeler" role="group" aria-label="Sekme örneği"><button type="button" aria-selected="true">Seçili iş</button><button type="button">Diğer iş</button></div></div>
+<div class="mesaj"><h3>Form alanı</h3><label for="o1" style="margin:0">İş nerede?</label><input id="o1" placeholder="Örneğin Şahinbey, Karataş"><small style="font-size:.95rem;color:var(--gumus)">Etiket her zaman görünür, örnek metin yalnızca ipucudur.</small></div>
+</div></div></section>
+<section class="bolum" style="background:var(--sari);color:#000"><div class="en"><h2>Uyulan kurallar</h2><ul class="kural">
+<li><b>Her ekrana uyar</b>1120, 900 ve 640 pikselde düzen değişir. 340 piksellik ekranda bile sayfa yana taşmaz.</li>
+<li><b>Parmakla kolay</b>Düğmeler 46 ile 58 piksel yüksekliğinde.</li>
+<li><b>Güneşte okunur</b>Yazı ve zemin kontrastı en az 5,3:1; WCAG AA sınırı 4,5:1.</li>
+<li><b>Klavyeyle gezilir</b>Sekmeler ok tuşlarıyla, galeri ok ve Esc tuşlarıyla çalışır. Odak hep görünür.</li>
+<li><b>Hareket az</b>Kendiliğinden oynayan öğe yok. Hareketi azalt ayarı açıksa kaydırma da anlıktır.</li>
+<li><b>Veri toplamaz</b>Form sunucuya bir şey göndermez, yalnızca WhatsApp mesajını hazırlar.</li>
+</ul></div></section>
+</main>
+<script>document.querySelectorAll('a[href="#"]').forEach(a=>a.addEventListener('click',e=>e.preventDefault()))</script>
+</body></html>

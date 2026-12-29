@@ -1,0 +1,13 @@
+{
+  "name": "fethi-sahan-hafriyat",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "node sunucu.mjs",
+    "build": "tsc",
+    "watch": "tsc --watch"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.0"
+  }
+}

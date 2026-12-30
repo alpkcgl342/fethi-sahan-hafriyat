@@ -1,0 +1,22 @@
+# Yalnızca sitenin dosyaları yayınlanır; ui-ux, src ve yerel sunucu yayına çıkmaz.
+# $URL, Netlify'ın verdiği site adresidir. Paylaşım önizlemesi tam adres ister.
+[build]
+  publish = "dist"
+  command = "rm -rf dist && mkdir dist && cp -r index.html css js img fonts dist/ && sed -i \"s#content=\\\"img/paylasim.jpg#content=\\\"$URL/img/paylasim.jpg#\" dist/index.html"
+
+[[headers]]
+  for = "/img/*"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"

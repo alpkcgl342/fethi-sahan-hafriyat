@@ -18,9 +18,11 @@ TypeScript üzerinde çalışırken ikinci bir terminalde `npm install` ve `npm 
 - `src/main.ts`: etkileşimlerin kaynağı (TypeScript)
 - `js/main.js`: `main.ts` dosyasından derlenen JavaScript. Elle düzenlemeyin.
 - `img/`, `fonts/`: görseller ve yazı tipleri. `img/logo.png` zeminsiz büyük logodur.
-- `sunucu.mjs`, `baslat.bat`: yalnızca yerel çalıştırma içindir, hosting'e yüklemeyin.
+- `sunucu.mjs`, `baslat.bat`: yalnızca yerel çalıştırma içindir, yayına çıkmaz.
 - `ui-ux/index.html`: UI/UX tasarım sayfası. Siteden bağlantısı yoktur, yayına almanız gerekmez.
 
 `main.ts` değişirse: `npm install`, sonra `npm run build`.
 
-Alan adı belli olunca `index.html` içindeki `og:image` adresini tam adrese çevirin (https://alanadiniz/img/paylasim.jpg). Paylaşım önizlemesi için gereklidir.
+## Netlify
+
+Ayarlar `netlify.toml` dosyasındadır, panelde değişiklik gerekmez. Paylaşım önizlemesinin adresi yayın sırasında kendiliğinden yazılır. Alan adı bağladıktan sonra bir kez yeniden yayınlayın.
